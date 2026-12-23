@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虫虫漫画网_免费在线漫画阅读平台_高清韩漫日漫国漫</title>
+<meta name="description" content="虫虫漫画网是专注漫画阅读的在线平台，提供高清韩漫、日漫、国漫免费阅读，每日更新热门连载与经典合集，支持多端流畅观看。">
+<meta name="keywords" content="虫虫漫画网,漫画在线阅读,韩漫,日漫,国漫,免费漫画">
+<link rel="canonical" href="https://www.chongchongmanhua.com/">
+<meta property="og:title" content="虫虫漫画网_免费在线漫画阅读平台">
+<meta property="og:description" content="虫虫漫画网，高清漫画在线免费看，每日更新韩漫、日漫、国漫连载。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "虫虫漫画网",
+  "alternateName": "ChongChong Manga",
+  "url": "https://www.chongchongmanhua.com/",
+  "description": "虫虫漫画网是专注漫画在线阅读的平台，提供高清韩漫、日漫、国漫免费阅读与每日更新。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "虫虫漫画网",
+    "url": "https://www.chongchongmanhua.com/",
+    "logo": "https://www.chongchongmanhua.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.chongchongmanhua.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1d4fd1;
+  --brand-soft:#e8f0ff;
+  --ink:#1b2430;
+  --ink-2:#4a5768;
+  --ink-3:#7b8798;
+  --line:#e2e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --accent:#ff6a3d;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(24,40,72,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;flex-shrink:0;
+}
+.logo .dot{
+  width:.9rem;height:.9rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .75rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.3rem .4rem .3rem .7rem;
+  transition:border-color .2s;
+}
+.search-box:focus-within{border-color:var(--brand);}
+.search-box input{
+  border:none;outline:none;font:inherit;font-size:.9rem;width:150px;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:8px;
+  padding:.34rem .7rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.search-tip{
+  font-size:.85rem;color:var(--ink-3);padding:.3rem 0;min-height:1.2rem;
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf1ff 0%,#f7f9ff 48%,#eef4ff 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.35;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:var(--brand);}
+.hero p{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,109,246,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  background:#fff;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+/* sections */
+section{padding:3rem 0;}
+.sec-title{font-size:clamp(1.3rem,2.4vw,1.65rem);margin:0 0 .5rem;}
+.sec-sub{color:var(--ink-3);font-size:.95rem;margin:0 0 1.8rem;}
+.filter-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.selected{background:var(--brand);border-color:var(--brand);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid rgba(226,232,240,.7);
+  transition:transform .22s ease,box-shadow .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(24,40,72,.14);}
+.card .thumb{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dde6f5;}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card h3{font-size:1.02rem;margin:0;}
+.card .meta{font-size:.82rem;color:var(--ink-3);}
+.card p{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 0;}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:10px;padding:.3rem .7rem;font-size:.82rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:#ffece8;border-color:#ffb5a3;color:#d8451c;}
+.icon-btn.saved{background:var(--brand-soft);border-color:#b9d0ff;color:var(--brand-dark);}
+.badge{
+  display:inline-block;font-size:.75rem;padding:.1rem .55rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;
+}
+/* intro text */
+.prose{
+  background:#fff;border-radius:var(--radius);padding:1.8rem 2rem;
+  box-shadow:var(--shadow);border:1px solid rgba(226,232,240,.7);
+}
+.prose h2{font-size:1.35rem;margin:0 0 .8rem;}
+.prose h3{font-size:1.08rem;margin:1.6rem 0 .5rem;color:var(--brand-dark);}
+.prose p{color:var(--ink-2);margin:.55rem 0;font-size:.98rem;}
+.two-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;}
+.fact-list{list-style:none;padding:0;margin:.8rem 0 0;display:grid;gap:.6rem;}
+.fact-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2);}
+.fact-list li::before{
+  content:"";width:.55rem;height:.55rem;border-radius:50%;background:var(--brand);
+  margin-top:.55rem;flex-shrink:0;
+}
+/* ranking list */
+.rank-list{display:grid;gap:.8rem;counter-reset:rank;}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border-radius:14px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);border:1px solid rgba(226,232,240,.7);
+  transition:transform .2s,border-color .2s;
+}
+.rank-item:hover{transform:translateX(4px);border-color:var(--brand);}
+.rank-no{
+  width:2rem;height:2rem;flex-shrink:0;border-radius:10px;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;background:var(--brand-soft);color:var(--brand-dark);
+}
+.rank-item:nth-child(1) .rank-no{background:#ffe9c9;color:#b4620a;}
+.rank-item:nth-child(2) .rank-no{background:#e8ecf5;color:#4a5768;}
+.rank-item:nth-child(3) .rank-no{background:#ffe3d6;color:#c2471b;}
+.rank-item .rank-main{flex:1;min-width:0;}
+.rank-item .rank-main strong{display:block;font-size:.98rem;}
+.rank-item .rank-main span{font-size:.82rem;color:var(--ink-3);}
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font:inherit;font-weight:600;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem;}
+.faq-a p{margin:.2rem 0;color:var(--ink-2);font-size:.93rem;}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2430;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,109,246,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+/* footer */
+.site-footer{background:#131c2b;color:#c6d0de;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p,.site-footer a{font-size:.88rem;color:#9fb0c6;line-height:1.9;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;color:#7c8ea6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;margin-left:auto;order:2;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    order:5;margin-top:.6rem;gap:.25rem;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;}
+  .search-box{width:100%;order:4;margin-top:.5rem;}
+  .search-box input{width:100%;flex:1;}
+  .hero{padding:2rem 0;}
+  .hero-stats{gap:1.1rem;}
+  section{padding:2.1rem 0;}
+  .prose{padding:1.3rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>虫虫漫画网</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">漫画书架</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#ranking">人气榜单</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="搜索漫画">
+      <input type="search" id="searchInput" placeholder="搜索漫画名称或题材…" aria-label="输入漫画关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+  <div class="wrap search-tip" id="searchTip" aria-live="polite"></div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">每日 08:00 更新</span>
+        <h1 id="heroTitle">虫虫漫画网，让<span>高清漫画阅读</span>成为日常</h1>
+        <p>虫虫漫画网汇集韩漫、日漫与国漫精品，覆盖恋爱、奇幻、悬疑、热血、日常等热门题材。页面加载轻快，翻阅顺滑，手机、平板、电脑同步阅读进度，打开即看，无需等待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入漫画书架</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><span>收录漫画作品</span></div>
+          <div><strong>300+</strong><span>每日连载更新</span></div>
+          <div><strong>98%</strong><span>读者活跃留存</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=900&q=80" alt="虫虫漫画网首页展示高清漫画阅读界面与漫画封面墙" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="libTitle">漫画书架：按题材挑选你的下一部心头好</h2>
+      <p class="sec-sub">分类筛选即时生效，点击卡片上的点赞或收藏可记录你的阅读偏好。</p>
+
+      <div class="filter-tags" id="filterTags" role="group" aria-label="题材筛选">
+        <button class="tag-btn selected" type="button" data-cat="all">全部</button>
+        <button class="tag-btn" type="button" data-cat="韩漫">韩漫</button>
+        <button class="tag-btn" type="button" data-cat="日漫">日漫</button>
+        <button class="tag-btn" type="button" data-cat="国漫">国漫</button>
+        <button class="tag-btn" type="button" data-cat="校园">校园恋爱</button>
+        <button class="tag-btn" type="button" data-cat="奇幻">奇幻冒险</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="韩漫 校园" data-name="夏夜先遣队">
+          <img class="thumb" src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=600&q=80" alt="韩漫《夏夜先遣队》校园恋爱题材封面插画" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">韩漫 · 校园</span>
+            <h3>夏夜先遣队</h3>
+            <span class="meta">更新至第 86 话 · 每周三更新</span>
+            <p>转学生与摄影社社长在盛夏相遇，一段关于暗房、蝉鸣和未寄出信件的青春故事。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1284">♥ <span>1284</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日漫 奇幻" data-name="潮汐编年史">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80" alt="日漫《潮汐编年史》奇幻冒险题材海面星辰封面" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">日漫 · 奇幻</span>
+            <h3>潮汐编年史</h3>
+            <span class="meta">更新至第 142 话 · 每周五更新</span>
+            <p>当海图上的岛屿一夜之间消失，少年航海士带着半枚罗盘踏上寻找失落王国的旅程。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="2107">♥ <span>2107</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国漫 奇幻" data-name="墨色长安">
+          <img class="thumb" src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=600&q=80" alt="国漫《墨色长安》古风奇幻题材城楼夜色封面" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">国漫 · 古风</span>
+            <h3>墨色长安</h3>
+            <span class="meta">更新至第 64 话 · 双周更</span>
+            <p>画师误入自己笔下的长安城，与守夜人一同查清坊间怪谈，找回被墨迹抹去的真相。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1633">♥ <span>1633</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日漫 校园" data-name="第七次告白">
+          <img class="thumb" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=600&q=80" alt="日漫《第七次告白》校园恋爱题材书桌与信纸封面" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">日漫 · 恋爱</span>
+            <h3>第七次告白</h3>
+            <span class="meta">已完结 · 共 120 话</span>
+            <p>同一位女生、同一条走廊、同一句开场白，却因为时间循环走出了七种不同的结局。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="3418">♥ <span>3418</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩漫 奇幻" data-name="无主工坊">
+          <img class="thumb" src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=600&q=80" alt="韩漫《无主工坊》奇幻题材工坊建筑封面图" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">韩漫 · 冒险</span>
+            <h3>无主工坊</h3>
+            <span class="meta">更新至第 57 话 · 隔周更新</span>
+            <p>废弃工坊会在午夜自行开工，年轻铁匠必须赶在黎明前修复一件改变命运的道具。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="962">♥ <span>962</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="国漫 校园" data-name="操场尽头有风">
+          <img class="thumb" src="https://images.unsplash.com/photo-1455849318743-b2233052fcff?auto=format&fit=crop&w=600&q=80" alt="国漫《操场尽头有风》校园青春题材操场封面" width="600" height="375" loading="lazy">
+          <div class="card-body">
+            <span class="badge">国漫 · 青春</span>
+            <h3>操场尽头有风</h3>
+            <span class="meta">更新至第 33 话 · 每周日更新</span>
+            <p>田径队替补少年的最后一场比赛，与约定好一起冲线的旧友，在起跑线前重新相遇。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="1502">♥ <span>1502</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE / 介绍 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="guideTitle">虫虫漫画网阅读指南与平台解析</h2>
+      <p class="sec-sub">从挑选作品到管理阅读进度，这里整理了实用信息，帮助你更快进入状态。</p>
+      <div class="prose">
+        <h3>什么是虫虫漫画网</h3>
+        <p>虫虫漫画网是一个以漫画在线阅读为核心的网站，收录范围覆盖韩国条漫、日本分镜漫画以及国产原创漫画。站内按照题材、地区、更新频率进行了细致分类，读者可以从「漫画书架」快速定位喜欢的类型，也可以使用顶部搜索框直接输入作品名、题材词或作者名进行检索。搜索结果会在页面内即时反馈，无需跳转，体验更连贯。</p>
+
+        <h3>阅读体验与界面设计</h3>
+        <p>虫虫漫画网在排版上坚持「内容优先」：阅读页去除多余装饰，只保留章节切换、上一话与下一话按钮，以及亮度与翻页方向设置。图片采用自适应加载，弱网环境下会先呈现低清骨架再逐级替换为高清画面，避免长时间白屏。针对手机端，条漫会自动拼接成连续长图，减少上下滑动中断；针对平板与桌面端，分镜漫画则提供单页与双页两种显示模式，可按屏幕宽度自动适配。</p>
+
+        <h3>更新机制与连载追踪</h3>
+        <p>平台在每日 08:00 进行一次集中更新，热门连载会额外安排周末加更。读者收藏作品后，书架会记录最新章节与上次阅读位置，再次进入时可以直接续看。若某部作品因作者休刊或版权调整暂停，页面会在作品简介处标注休刊时间与预计回归周期，信息透明，避免反复空跑。</p>
+
+        <h3>如何挑选适合自己的漫画</h3>
+        <p>建议初学者从评分与人气榜单入手：先看「人气榜单」中排名靠前的作品，再根据题材标签判断是否符合口味；如果偏好强节奏剧情，可选择奇幻冒险与悬疑推理分类；如果希望在碎片时间轻松阅读，校园恋爱与日常单元剧会更合适。每张作品卡片都展示了更新进度与题材标签，读者可以在不进入详情页的情况下完成初步筛选。</p>
+
+        <ul class="fact-list">
+          <li>支持收藏、点赞与阅读进度记录，偏好数据保存在本地浏览器。</li>
+          <li>题材标签与搜索框联动，输入关键词即刻过滤作品卡片。</li>
+          <li>章节列表按顺序排列，支持一键返回顶部与跳到最新话。</li>
+          <li>页面按移动端优先原则设计，横屏与竖屏均可正常阅读。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- RANKING -->
+  <section id="ranking" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="rankTitle">本周人气榜单</h2>
+      <p class="sec-sub">数据来自虫虫漫画网近期阅读时长与追更人数统计，每周更新一次。</p>
+      <div class="rank-list">
+        <div class="rank-item">
+          <span class="rank-no">1</span>
+          <div class="rank-main">
+            <strong>第七次告白</strong>
+            <span>日漫 · 恋爱 · 3418 人点赞</span>
+          </div>
+          <span class="badge">已完结</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">2</span>
+          <div class="rank-main">
+            <strong>潮汐编年史</strong>
+            <span>日漫 · 奇幻冒险 · 2107 人点赞</span>
+          </div>
+          <span class="badge">连载中</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">3</span>
+          <div class="rank-main">
+            <strong>墨色长安</strong>
+            <span>国漫 · 古风奇幻 · 1633 人点赞</span>
+          </div>
+          <span class="badge">连载中</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">4</span>
+          <div class="rank-main">
+            <strong>操场尽头有风</strong>
+            <span>国漫 · 青春校园 · 1502 人点赞</span>
+          </div>
+          <span class="badge">连载中</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">5</span>
+          <div class="rank-main">
+            <strong>夏夜先遣队</strong>
+            <span>韩漫 · 校园恋爱 · 1284 人点赞</span>
+          </div>
+          <span class="badge">连载中</span>
+        </div>
+        <div class="rank-item">
+          <span class="rank-no">6</span>
+          <div class="rank-main">
+            <strong>无主工坊</strong>
+            <span>韩漫 · 奇幻冒险 · 962 人点赞</span>
+          </div>
+          <span class="badge">隔周更</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS / 内容扩展 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="newsTitle">虫虫漫画网近期动态与编辑点评</h2>
+      <p class="sec-sub">平台运营、作品上线与阅读技巧，帮助读者更快掌握最新信息。</p>
+      <div class="two-col">
+        <div class="prose">
+          <h3>12 月新作集中上线</h3>
+          <p>进入十二月，虫虫漫画网迎来一轮新作集中上线，涉及悬疑推理、治愈日常与运动竞技三类题材。其中多部作品来自国内独立漫画作者投稿，画面风格与叙事节奏各具特色，编辑团队在推荐位中给予了重点展示。</p>
+          <h3>阅读缓存优化完成</h3>
+          <p>平台对图片加载链路做了重新梳理，常见封面与章节首图采用更优的压缩策略，移动端首页首屏打开速度明显改善，连续翻阅多话时的卡顿感有所降低。</p>
+          <h3>系列化内容侧重专题推荐</h3>
+          <p>针对偏好系列阅读的读者，站内新增按系列归类的专题入口，同一世界观下的长线作品可以一次性找到，减少反复搜索的成本。</p>
+        </div>
+        <div class="prose">
+          <h3>编辑点评：三部值得细读的作品</h3>
+          <p>《潮汐编年史》的世界观铺陈克制而扎实，前二十话的伏笔回收干脆；《墨色长安》在古风设定中融入了现实议题，人物弧光完整；《第七次告白》用时间循环结构探讨青春中「说出口」的勇气，结局处理温柔且有力量。</p>
+          <h3>读者活动：书单征集</h3>
+          <p>虫虫漫画网持续开放读者书单征集，读者可以在站内提交自己的漫画推荐清单，入选书单会在首页专题中展示，帮助更多同好发现被低估的优质作品。</p>
+          <h3>阅读习惯小建议</h3>
+          <p>建议把收藏夹当作「待读清单」使用，每读完一话就更新一次进度；在碎片时间优先阅读单元剧，在整块时间阅读长线连载，阅读体验会更连贯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="faqTitle">常见问题</h2>
+      <p class="sec-sub">点击问题即可展开答案，关于虫虫漫画网的使用疑问基本都能在这里找到说明。</p>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">虫虫漫画网需要注册才能看漫画吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>浏览与阅读无需注册即可进行。收藏与点赞记录保存在当前浏览器本地，换设备后不会自动同步，这是当前版本的设计取舍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的关键词怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以尝试缩短关键词，例如只输入作品名的前两个字，或直接输入题材词如「校园」「奇幻」。页面会即时给出匹配结果数量与提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">漫画更新一般是什么时间？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>集中更新时间为每日 08:00，热门连载会安排在周五、周日加更。每部作品的卡片上都会标注具体的更新节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端横屏看漫画显示不全？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议使用竖屏阅读条漫类作品。横屏下分镜漫画会自动切换为双页模式，如仍显示异常，可刷新页面或检查浏览器缩放比例是否为 100%。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品停更了会怎么提示？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>暂停连载的作品会在名称旁标注休刊状态，并在简介中说明预计回归周期，读者可以据此决定是否继续追更。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="aboutTitle">关于虫虫漫画网</h2>
+      <p class="sec-sub">一个把阅读体验放在第一位的漫画平台。</p>
+      <div class="prose">
+        <h3>平台理念</h3>
+        <p>虫虫漫画网相信「读得舒服」比「看得多」更重要。因此在产品设计上，我们宁可少放一层推荐位，也要保证正文阅读区足够干净；宁可把筛选入口做得更明确，也不让读者在海量作品中迷失方向。平台坚持内容分级与版权规范，尊重创作者的劳动成果，也尊重读者的时间。</p>
+        <h3>内容合作</h3>
+        <p>我们欢迎漫画作者、工作室与版权方与虫虫漫画网建立联系。合作内容包括作品上线、专栏推荐、系列专题组织以及读者活动联合策划。平台提供清晰的更新排期与数据反馈，帮助作者了解作品在读者中的真实反馈。</p>
+        <h3>下一步计划</h3>
+        <p>未来一段时间，虫虫漫画网将重点推进三件事：优化移动端长图加载性能、完善书架同步能力、以及在推荐系统中引入更细致的题材理解，让不同阅读偏好的读者都能更快遇到合适的作品。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>虫虫漫画网</h4>
+        <p>高清漫画在线阅读平台，收录韩漫、日漫与国漫作品，每日更新热门连载，支持多端流畅阅读。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <p><a href="#library">漫画书架</a><br><a href="#ranking">人气榜单</a><br><a href="#guide">阅读指南</a></p>
+      </div>
+      <div>
+        <h4>帮助与反馈</h4>
+        <p><a href="#faq">常见问题</a><br><a href="#about">关于我们</a><br><a href="#top">回到顶部</a></p>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <p>站内作品信息与更新节奏以页面标注为准，平台倡导正版阅读与合理使用。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 虫虫漫画网 · 在线漫画阅读</span>
+      <span>本页为品牌官方展示页</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  // 移动端导航折叠
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.dataset.name || '').toLowerCase();
+      var cats = (card.dataset.cat || '');
+      var matchCat = (currentCat === 'all') || cats.indexOf(currentCat) > -1;
+      var matchQ = !q || name.indexOf(q) > -1 || cats.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q || currentCat !== 'all'){
+      searchTip.textContent = visible > 0
+        ? '已为你筛选出 ' + visible + ' 部相关漫画。'
+        : '暂未找到匹配的漫画，试试更短的关键词，如“校园”“奇幻”。';
+    } else {
+      searchTip.textContent = '';
+    }
+    return visible;
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if(!q){ searchTip.textContent = '请输入漫画名称或题材关键词后再搜索。'; return; }
+    var n = applyFilter();
+    if(n > 0){ toast('已筛选 ' + n + ' 部与「' + q + '」相关的漫画'); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ applyFilter(); }
+  });
+
+  // 标签筛选
+  var tagBtns = document.querySelectorAll('#filterTags .tag-btn');
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      currentCat = btn.dataset.cat;
+      var n = applyFilter();
+      toast('已切换到「' + btn.textContent + '」分类，共 ' + n + ' 部作品');
+    });
+  });
+
+  // 点赞 / 收藏
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        span.textContent = base;
+        toast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        span.textContent = base + 1;
+        toast('感谢点赞，已记录你的偏好');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        toast('已从收藏夹移除');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        toast('已加入收藏夹，方便下次续看');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+</body>
+</html>
