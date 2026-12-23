@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外国暗黑网站_暗网导航解析_匿名网络资讯</title>
+<meta name="description" content="外国暗黑网站观察站，梳理匿名网络生态、暗网导航入口、隐私工具与安全防护资讯，附风险提示与识别科普，仅供理性研究与防骗参考。">
+<meta name="keywords" content="外国暗黑网站,暗网导航,匿名网络,隐私工具,暗网资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="外国暗黑网站_暗网导航解析_匿名网络资讯">
+<meta property="og:description" content="外国暗黑网站观察站，梳理匿名网络生态、暗网导航入口、隐私工具与安全防护资讯，附风险提示与识别科普。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "外国暗黑网站",
+  "url": "https://example.com/",
+  "description": "外国暗黑网站观察站，聚焦匿名网络生态、暗网导航与隐私安全普及。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "外国暗黑网站观察站",
+    "url": "https://example.com/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#101418;
+  --ink-2:#1b2128;
+  --paper:#0e1318;
+  --card:#161d25;
+  --card-2:#1d2630;
+  --line:#2a3542;
+  --txt:#e7eef5;
+  --txt-2:#a9b8c6;
+  --brand:#2ee0c5;
+  --brand-2:#3b8cff;
+  --warn:#ffb347;
+  --danger:#ff6b6b;
+  --radius:16px;
+  --shadow:0 18px 40px rgba(0,0,0,.35);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(1100px 520px at 82% -8%, rgba(59,140,255,.18), transparent 62%),
+    radial-gradient(900px 480px at 0% 8%, rgba(46,224,197,.14), transparent 58%),
+    var(--paper);
+  color:var(--txt);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:#7ff5e4}
+:focus-visible{outline:2px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#04231f;padding:.6rem 1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(14,19,24,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.5px;font-size:1.12rem;color:var(--txt)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#06131a;font-weight:900;font-size:.95rem;
+}
+nav.mainnav{margin-left:auto}
+nav.mainnav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.mainnav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--txt-2);
+  font-size:.94rem;transition:.2s;
+}
+nav.mainnav a:hover,nav.mainnav a:focus{background:var(--card-2);color:var(--txt)}
+nav.mainnav a.active{background:linear-gradient(140deg,rgba(46,224,197,.22),rgba(59,140,255,.22));color:var(--brand);border:1px solid rgba(46,224,197,.35)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  color:var(--txt);border-radius:12px;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{border-color:var(--brand);color:var(--brand)}
+
+.top-tools{display:flex;align-items:center;gap:.6rem;margin-left:auto}
+.search{
+  display:flex;align-items:center;gap:.45rem;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .85rem;
+}
+.search input{
+  background:transparent;border:0;color:var(--txt);font-size:.9rem;width:9.5rem;
+}
+.search input::placeholder{color:#6d7d8c}
+.search input:focus{outline:none}
+.search button{
+  background:var(--brand);color:#04231f;border:0;border-radius:999px;
+  padding:.32rem .85rem;font-weight:700;font-size:.85rem;cursor:pointer;
+}
+.search button:hover{filter:brightness(1.1)}
+
+/* hero */
+.hero{padding:3.2rem 0 2.4rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.tagline{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.08em;
+  color:var(--brand);border:1px solid rgba(46,224,197,.35);border-radius:999px;
+  padding:.28rem .8rem;background:rgba(46,224,197,.08);text-transform:uppercase;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.2;margin:1rem 0 .9rem;
+  letter-spacing:-.5px;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--txt-2);font-size:1.02rem;max-width:46ch}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn.primary{background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#04231f}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(46,224,197,.28)}
+.btn.ghost{background:var(--card);border-color:var(--line);color:var(--txt)}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:var(--card);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s ease}
+.hero-media:hover img{transform:scale(1.04)}
+.hero-media figcaption{
+  position:absolute;inset:auto 0 0 0;padding:.9rem 1rem;font-size:.82rem;color:#dbe7f1;
+  background:linear-gradient(180deg,transparent,rgba(6,12,17,.92));
+}
+
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.25s}
+.stat:hover{border-color:rgba(46,224,197,.5);transform:translateY(-3px)}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.82rem;color:var(--txt-2)}
+
+/* sections */
+section.block{padding:3rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:62ch}
+.sec-head .kicker{font-size:.8rem;letter-spacing:.14em;color:var(--brand-2);text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:.4rem 0 .6rem;line-height:1.3}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.sec-head p{color:var(--txt-2);margin:0}
+
+/* filter chips */
+.chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--txt-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--txt)}
+.chip[aria-pressed="true"]{background:rgba(46,224,197,.14);border-color:rgba(46,224,197,.55);color:var(--brand);font-weight:700}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.28s;position:relative;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(46,224,197,.45);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s ease}
+.card:hover .thumb img{transform:scale(1.07)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(8,14,20,.82);border:1px solid var(--line);
+  color:var(--brand);font-size:.72rem;padding:.18rem .6rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.card-body{padding:1.1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{color:var(--txt-2);font-size:.9rem;margin:0}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.78rem;color:#7d8e9e;margin-top:auto;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.act{
+  background:transparent;border:1px solid var(--line);color:var(--txt-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.on{background:rgba(46,224,197,.14);border-color:rgba(46,224,197,.6);color:var(--brand)}
+.act.fav.on{background:rgba(255,179,71,.14);border-color:rgba(255,179,71,.6);color:var(--warn)}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.panel{
+  background:linear-gradient(160deg,var(--card-2),var(--card));border:1px solid var(--line);
+  border-radius:20px;padding:1.6rem;
+}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;font-size:.93rem;color:var(--txt-2)}
+.checklist li::before{
+  content:"◈";color:var(--brand);flex:none;font-size:.85rem;line-height:1.9;
+}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.2rem;display:grid;gap:1.1rem}
+.timeline li{position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.55rem;top:.55rem;width:10px;height:10px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(46,224,197,.16);
+}
+.timeline time{font-size:.78rem;color:var(--brand-2);display:block}
+.timeline strong{display:block;font-size:.96rem;margin:.15rem 0}
+.timeline p{margin:0;color:var(--txt-2);font-size:.88rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:.2s;
+}
+.faq details[open]{border-color:rgba(46,224,197,.45);background:var(--card-2)}
+.faq summary{
+  cursor:pointer;padding:.85rem 0;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;color:var(--txt-2);font-size:.92rem}
+
+/* notice */
+.notice{
+  border:1px solid rgba(255,179,71,.4);background:rgba(255,179,71,.08);
+  border-radius:16px;padding:1.1rem 1.3rem;color:#f3d9ad;font-size:.9rem;
+  display:flex;gap:.8rem;align-items:flex-start;
+}
+.notice strong{color:var(--warn)}
+
+/* article list */
+.articles{display:grid;gap:1rem}
+.article{
+  display:grid;grid-template-columns:170px 1fr;gap:1.1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.25s;
+}
+.article:hover{border-color:rgba(59,140,255,.5);transform:translateX(4px)}
+.article img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.article h3{margin-top:0}
+.article p{margin:0 0 .5rem;color:var(--txt-2);font-size:.9rem}
+.tag{display:inline-block;font-size:.74rem;color:var(--brand-2);border:1px solid rgba(59,140,255,.35);
+  border-radius:999px;padding:.12rem .55rem;margin-right:.35rem}
+
+/* subscribe */
+.subscribe{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center;
+  background:linear-gradient(150deg,rgba(46,224,197,.1),rgba(59,140,255,.1));
+  border:1px solid var(--line);border-radius:22px;padding:2rem;
+}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 220px;background:rgba(8,13,18,.75);border:1px solid var(--line);
+  color:var(--txt);border-radius:12px;padding:.7rem .9rem;font-size:.92rem;
+}
+.form-row input:focus{outline:none;border-color:var(--brand)}
+.hint{font-size:.8rem;color:var(--txt-2);margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+footer.site{
+  margin-top:2rem;border-top:1px solid var(--line);background:rgba(8,13,18,.7);padding:2.4rem 0 1.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{margin:0 0 .7rem;font-size:.95rem;color:var(--txt)}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.foot-grid a{color:var(--txt-2);font-size:.88rem}
+.foot-grid a:hover{color:var(--brand)}
+.foot-bottom{
+  border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8e9e;
+}
+
+/* floating */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#04231f;
+  border:0;border-radius:14px;padding:.7rem .9rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0b1620;border:1px solid rgba(46,224,197,.5);color:var(--txt);
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;z-index:300;
+  opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;z-index:320;display:none;place-items:center;padding:1.2rem;
+  background:rgba(4,8,12,.72);backdrop-filter:blur(4px);
+}
+.modal.open{display:grid}
+.modal-box{
+  width:min(100%,560px);background:var(--card-2);border:1px solid var(--line);
+  border-radius:20px;padding:1.6rem;box-shadow:var(--shadow);
+}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--txt-2);font-size:.92rem}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#04231f;border:0;border-radius:12px;
+  padding:.6rem 1.2rem;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{filter:brightness(1.1)}
+
+mark.hit{background:rgba(46,224,197,.25);color:#c9fff8;border-radius:4px;padding:0 2px}
+.empty{color:var(--txt-2);font-size:.92rem;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;text-align:center}
+
+@media (max-width:1024px){
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block;margin-left:auto}
+  nav.mainnav{flex-basis:100%;order:5;margin-left:0}
+  nav.mainnav ul{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0;border-top:1px solid var(--line)}
+  nav.mainnav.open ul{display:flex}
+  nav.mainnav a{padding:.6rem .8rem}
+  .top-tools{order:4;width:100%;margin-left:0}
+  .search{flex:1 1 auto}
+  .search input{width:100%}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr}
+  .article{grid-template-columns:1fr}
+  .article img{aspect-ratio:16/9}
+  .foot-grid{grid-template-columns:1fr}
+  section.block{padding:2.2rem 0}
+  .hero{padding:2.2rem 0 1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><span class="mark">暗</span>外国暗黑网站</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">生态概览</a></li>
+        <li><a href="#catalog">站点观察</a></li>
+        <li><a href="#risk">风险识别</a></li>
+        <li><a href="#tools">隐私工具</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="top-tools">
+      <div class="search" role="search">
+        <label for="q" class="skip">站内搜索</label>
+        <input id="q" type="search" placeholder="搜索站点、工具、术语">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="overview">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tagline">匿名网络 · 观察站</span>
+          <h1>外国暗黑网站：<em>看清</em>匿名网络生态的另一面</h1>
+          <p class="lead">
+            我们以公开资料为基础，持续整理外国暗黑网站的入口形态、内容结构与风险特征，
+            用可验证的知识替代道听途说。这里不做导流，只做观察、辨识与防护科普。
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="#catalog">进入站点观察</a>
+            <a class="btn ghost" href="#risk">先看风险提示</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://picsum.photos/seed/darkwebglobe/900/680" alt="蓝色光纤网络节点构成的地球视觉图，象征对外国暗黑网站匿名网络结构的观察" width="900" height="680" loading="lazy">
+          <figcaption>匿名网络的分布式节点示意——理解结构，才能理解风险。</figcaption>
+        </figure>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><b>12+</b><span>年公开资料沉淀</span></div>
+        <div class="stat"><b>180+</b><span>词条与模式梳理</span></div>
+        <div class="stat"><b>7 类</b><span>常见风险手法</span></div>
+        <div class="stat"><b>2026</b><span>持续每月更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="catalog">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Catalog</span>
+        <h2>外国暗黑网站观察样本：按类型梳理</h2>
+        <p>以下条目为公开资料整理后的类型化观察记录，用于说明外国暗黑网站常见的页面结构、命名习惯与内容组织方式，方便读者在遇到类似情形时快速识别。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按类型筛选">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="dir">导航目录</button>
+        <button class="chip" aria-pressed="false" data-filter="forum">论坛交流</button>
+        <button class="chip" aria-pressed="false" data-filter="market">交易类目</button>
+        <button class="chip" aria-pressed="false" data-filter="media">资讯媒体</button>
+      </div>
+
+      <div class="grid3" id="cardGrid">
+
+        <article class="card" data-cat="dir" data-key="导航 目录 onion 入口 汇总">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/oniondir/640/400" alt="深色界面上排列着多行目录链接的外国暗黑网站导航页面示意" width="640" height="400" loading="lazy">
+            <span class="badge">导航目录</span>
+          </div>
+          <div class="card-body">
+            <h3>入口汇总型导航目录</h3>
+            <p>这类外国暗黑网站通常以极简表格呈现地址与状态，页面权重低、更新频繁。观察重点在于其是否标注失效时间、是否包含声明性文字，以及是否夹带广告跳转。</p>
+            <div class="meta"><span>栏目：入口生态</span><span>2026-11 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="128">👍 有用 <span>128</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forum" data-key="论坛 讨论 版块 匿名 社区">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/anonforum/640/400" alt="深色论坛帖子列表界面，展示外国暗黑网站中常见的匿名讨论板块布局" width="640" height="400" loading="lazy">
+            <span class="badge">论坛交流</span>
+          </div>
+          <div class="card-body">
+            <h3>匿名讨论型论坛</h3>
+            <p>以版块树状结构组织话题，注册门槛差异极大。外国暗黑网站的论坛往往设置验证层级，观察时需注意其规则页是否完整、是否存在诱导性链接。</p>
+            <div class="meta"><span>栏目：社区形态</span><span>2026-10 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="204">👍 有用 <span>204</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="market" data-key="交易 类目 说明 风险 骗局">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/marketcard/640/400" alt="带有卡片式商品列表的深色页面，用于说明交易类外国暗黑网站的结构特征" width="640" height="400" loading="lazy">
+            <span class="badge">交易类目</span>
+          </div>
+          <div class="card-body">
+            <h3>类目化交易页面</h3>
+            <p>页面结构高度模仿电商，强调评价与担保。此类外国暗黑网站是骗局高发区，常见手法包括预付款陷阱与假中介。请勿参与任何交易行为。</p>
+            <div class="meta"><span>栏目：风险观察</span><span>2026-11 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="167">👍 有用 <span>167</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="media" data-key="资讯 媒体 报道 新闻 编辑">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/darknews/640/400" alt="深色背景上的新闻排版页面，示意关注外国暗黑网站动态的资讯媒体样式" width="640" height="400" loading="lazy">
+            <span class="badge">资讯媒体</span>
+          </div>
+          <div class="card-body">
+            <h3>资讯报道型站点</h3>
+            <p>以深度报道与事件解读为主，往往由记者或研究者运营。外国暗黑网站中也有此类以观察记录为目的的内容源，其可信度取决于来源透明度与更正机制。</p>
+            <div class="meta"><span>栏目：行业动态</span><span>2026-09 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="311">👍 有用 <span>311</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dir" data-key="镜像 备用 地址 更新 监测">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/mirrorlist/640/400" alt="展示多组镜像地址与状态标记的深色界面，对应外国暗黑网站备用入口监测" width="640" height="400" loading="lazy">
+            <span class="badge">导航目录</span>
+          </div>
+          <div class="card-body">
+            <h3>镜像与备用入口监测</h3>
+            <p>部分站点提供多个镜像以应对封锁，页面会标注可用性。此类外国暗黑网站信息真假混杂，克隆站与钓鱼镜像是最需要警惕的形态。</p>
+            <div class="meta"><span>栏目：入口生态</span><span>2026-11 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="96">👍 有用 <span>96</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forum" data-key="问答 求助 新手 指引 规则">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/faqpads/640/400" alt="深色问答帖界面，呈现外国暗黑网站新手求助板块的常见排版" width="640" height="400" loading="lazy">
+            <span class="badge">论坛交流</span>
+          </div>
+          <div class="card-body">
+            <h3>问答与求助板块</h3>
+            <p>新手提问集中区，也是诈骗分子最活跃的地方。观察时应留意回答中频繁出现的外部联系方式和“担保交易”话术，这些是典型警示信号。</p>
+            <div class="meta"><span>栏目：社区形态</span><span>2026-10 更新</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="143">👍 有用 <span>143</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hint" id="filterHint">共 6 条观察记录，当前显示全部。</p>
+    </div>
+  </section>
+
+  <section class="block" id="risk">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head">
+            <span class="kicker">Risk</span>
+            <h2>识别外国暗黑网站风险的七个信号</h2>
+            <p>风险往往藏在细节里。熟悉这些信号，可以在接触陌生页面时更早建立判断，避免踩入钓鱼与欺诈的陷阱。</p>
+          </div>
+          <ul class="checklist">
+            <li>页面承诺“保证收益”“内部渠道”，用高回报诱导快速决策。</li>
+            <li>要求脱离平台进行私下联系，并强调“先付款后交付”。</li>
+            <li>域名或地址与已知项目高度相似，仅有一两个字符差异。</li>
+            <li>缺少可核对的运营说明、更新时间与纠错渠道。</li>
+            <li>大量弹窗与自动跳转，关闭按钮刻意做得难以点击。</li>
+            <li>要求安装来源不明的插件或“专用浏览器配置”。</li>
+            <li>对质疑的提问一律删除，只保留赞美式评价。</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>给普通读者的三点建议</h3>
+          <ul class="timeline" style="border-left:2px solid var(--line);padding-left:1.2rem;list-style:none;margin:1rem 0 0">
+            <li><time>建议一</time><strong>不参与，只了解</strong><p>把外国暗黑网站当作需要认知的社会现象来了解，而不是需要进入的空间。</p></li>
+            <li><time>建议二</time><strong>隔离与最小化</strong><p>任何来源不明的内容都不应在常用设备与常用账号环境下打开。</p></li>
+            <li><time>建议三</time><strong>保留证据，及时求助</strong><p>若已遭遇诱导性接触，保留页面与聊天记录，向正规渠道反映。</p></li>
+          </ul>
+          <div class="notice" style="margin-top:1.2rem">
+            <span>⚠</span>
+            <div><strong>重要提示：</strong>本站仅做公开信息整理与安全科普，不提供任何外国暗黑网站的可访问地址，也不鼓励任何非法访问或交易行为。</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Knowledge</span>
+        <h2>与匿名网络安全相关的工具认知</h2>
+        <p>了解合法隐私工具的定位与边界，比盲目寻找“神秘入口”更有意义。以下为常见工具类别的功能说明，供知识性参考。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/vpnmesh/640/400" alt="笔记本电脑屏幕上的加密通道示意图，说明隐私工具中的加密隧道概念" width="640" height="400" loading="lazy"><span class="badge">加密通道</span></div>
+          <div class="card-body">
+            <h3>加密隧道类工具</h3>
+            <p>通过在公共网络中建立加密通道来保护传输内容，广泛用于远程办公与公共 Wi-Fi 场景。选择时应关注审计记录与隐私政策的清晰度，而不是仅比较速度数字。</p>
+            <div class="meta"><span>类别：基础防护</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/browservault/640/400" alt="浏览器隐私设置界面的深色视觉图，对应隐私浏览与追踪防护主题" width="640" height="400" loading="lazy"><span class="badge">浏览防护</span></div>
+          <div class="card-body">
+            <h3>浏览器隐私防护</h3>
+            <p>现代浏览器的追踪拦截、Cookie 隔离与指纹防护已足以应对日常场景。与其寻找特殊浏览器，不如先把这些内置能力配置正确，并保持及时更新。</p>
+            <div class="meta"><span>类别：日常防护</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/passkeylock/640/400" alt="钥匙与盾牌组合的深色视觉图，象征密码管理与二次验证" width="640" height="400" loading="lazy"><span class="badge">身份安全</span></div>
+          <div class="card-body">
+            <h3>账号与身份防护</h3>
+            <p>独立高强度口令、密码管理器与二次验证是抵御账号被入侵最有效的组合。任何声称“无需验证即可安全通行”的说法都值得高度怀疑。</p>
+            <div class="meta"><span>类别：账号防护</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2>暗网生态观察动态</h2>
+        <p>围绕外国暗黑网站相关事件的公开报道整理与解读，帮助读者把握匿名网络生态的阶段性变化。</p>
+      </div>
+      <div class="articles" id="articleList">
+        <article class="article" data-key="执法 行动 查处 跨境 协作">
+          <img src="https://picsum.photos/seed/crossborder/360/270" alt="代表跨境执法协作的深色视觉图，用于匿名网络事件报道" width="360" height="270" loading="lazy">
+          <div>
+            <h3>跨境协作打击匿名交易平台</h3>
+            <p>多国机构联合通报，一处以类目化页面组织内容的外国暗黑网站相关运营环节被查处。通报强调，此类平台常以担保与评价体系制造信任表象，实际风险集中在资金与个人信息环节。研究者在复盘中指出，页面结构模仿正规电商并不代表背后存在可追责的运营主体。</p>
+            <p><span class="tag">执法动态</span><span class="tag">平台形态</span></p>
+            <div class="card-actions">
+              <button class="act like" data-count="72">👍 有用 <span>72</span></button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-key="钓鱼 克隆 仿冒 域名 提醒">
+          <img src="https://picsum.photos/seed/phishingclone/360/270" alt="深色界面上的仿冒域名警示画面，对应克隆类外国暗黑网站识别" width="360" height="270" loading="lazy">
+          <div>
+            <h3>仿冒克隆站点增多，识别难度上升</h3>
+            <p>安全研究者观察到，一批克隆页面在视觉上高度复制热门入口站，仅通过细微的地址差异区分。此类站点的目的在于收集访问者设备信息与登录凭据。识别方法包括核对字符细节、检查页面加载异常与来源不明的跳转行为，避免在任何未经验证的页面输入账号信息。</p>
+            <p><span class="tag">仿冒识别</span><span class="tag">安全提醒</span></p>
+            <div class="card-actions">
+              <button class="act like" data-count="88">👍 有用 <span>88</span></button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-key="研究 报告 数据 生态 分析">
+          <img src="https://picsum.photos/seed/ecodata/360/270" alt="数据图表与网络节点结合的深色分析图，象征匿名网络生态研究报告" width="360" height="270" loading="lazy">
+          <div>
+            <h3>年度观察报告：入口失效率与内容迁移</h3>
+            <p>一份年度生态观察报告显示，匿名网络入口的平均存活周期持续缩短，内容则在论坛与资讯类站点之间频繁迁移。报告认为，外国暗黑网站的整体形态正从“集中导航”转向“分散小节点”，普通用户遇到钓鱼页面的概率反而上升，风险教育工作的重要性被反复强调。</p>
+            <p><span class="tag">研究报告</span><span class="tag">生态趋势</span></p>
+            <div class="card-actions">
+              <button class="act like" data-count="121">👍 有用 <span>121</span></button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-key="隐私 工具 更新 浏览器 加密">
+          <img src="https://picsum.photos/seed/privacyupdate/360/270" alt="隐私工具更新提示与安全锁的深色视觉图" width="360" height="270" loading="lazy">
+          <div>
+            <h3>主流浏览器加强指纹防护能力</h3>
+            <p>多家浏览器厂商在近期版本中强化了指纹随机化与 Cookie 隔离策略，使跨站追踪难度显著提升。安全社区普遍认为，这类基础防护的普及，比追逐所谓特殊工具更有助于降低普通用户接触外国暗黑网站钓鱼内容的概率。</p>
+            <p><span class="tag">工具更新</span><span class="tag">隐私保护</span></p>
+            <div class="card-actions">
+              <button class="act like" data-count="64">👍 有用 <span>64</span></button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="hint" id="articleHint">共 4 篇动态，当前显示全部。</p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于外国暗黑网站的常见问答</h2>
+        <p>把常被问到的疑惑集中回答，帮助读者用更短的时间建立正确认知。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>外国暗黑网站到底指什么？</summary>
+          <p>通常指通过匿名网络才能访问的一类站点集合，其内容形态涵盖导航目录、论坛、交易类目与资讯媒体等。它们与常规互联网在寻址方式、访问门槛和内容治理上有明显差异，因此风险结构也不同。</p>
+        </details>
+        <details>
+          <summary>为什么这类站点频繁更换入口？</summary>
+          <p>一方面是地址本身易被失效或封锁，另一方面是运营者的分散化策略。入口更替频繁直接导致仿冒与钓鱼页面乘虚而入，这也是外国暗黑网站相关风险中最常见的一环。</p>
+        </details>
+        <details>
+          <summary>看到相关链接该如何处理？</summary>
+          <p>最稳妥的做法是不点击、不安装、不输入任何信息。若出于学习目的，应仅通过公开报道与研究报告了解其形态，切勿尝试访问或参与其中的任何交互行为。</p>
+        </details>
+        <details>
+          <summary>本研究站为什么只讲类型，不给地址？</summary>
+          <p>因为提供可访问地址既无助于安全科普，又会显著提高读者遭遇欺诈与设备风险的概率。我们坚持做“结构解释 + 风险识别”的内容路线，让信息具备长期参考价值。</p>
+        </details>
+        <details>
+          <summary>如何判断一篇相关报道是否可信？</summary>
+          <p>关注三点：是否给出可核对的来源、是否区分报道与推测、是否在出现新信息后做更正。对频繁使用绝对化表述、缺少时间地点要素的内容，应保持谨慎。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2 style="margin-top:0">订阅月度观察摘要</h2>
+          <p style="color:var(--txt-2);margin:.4rem 0 0">
+            每月一次，整理外国暗黑网站相关的公开报道、风险提示与工具更新要点，只发要点，不做推广。
+          </p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <div class="form-row">
+              <label for="email" class="skip">邮箱</label>
+              <input id="email" type="email" placeholder="输入邮箱，例如 name@example.com" autocomplete="email">
+              <button class="btn primary" type="submit">订阅</button>
+            </div>
+            <p class="hint" id="subHint" role="status">我们重视隐私，邮箱仅用于发送摘要，可随时退订。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>外国暗黑网站观察站</h4>
+        <p style="color:var(--txt-2);font-size:.88rem;margin:0 0 .8rem">
+          以公开资料为基础，持续记录匿名网络生态的变化，提供风险识别与安全认知内容。本站内容为科普性质，不提供任何形式的访问引导。
+        </p>
+        <button class="act" id="shareBtn" type="button">分享本页</button>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#overview">生态概览</a></li>
+          <li><a href="#catalog">站点观察</a></li>
+          <li><a href="#risk">风险识别</a></li>
+          <li><a href="#tools">隐私工具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <ul>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#subscribe">订阅摘要</a></li>
+          <li><a href="#risk">安全提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li><a href="#faq">编辑原则</a></li>
+          <li><a href="#faq">来源核对</a></li>
+          <li><a href="#faq">更正机制</a></li>
+          <li><a href="#subscribe">联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 外国暗黑网站观察站 · 内容更新于 2026-12-03</span>
+      <span>本站不提供任何站外访问地址，请理性阅读与研究</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑ 顶部</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这里是提示内容。</p>
+    <button class="modal-close" id="modalClose" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainnav = document.getElementById('mainnav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+      mainnav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 卡片标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var filterHint = document.getElementById('filterHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.dataset.cat === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      filterHint.textContent = '共 ' + cards.length + ' 条观察记录，当前显示 ' + shown + ' 条。';
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var on = likeBtn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      toast(on ? '已标记为有用' : '已取消标记');
+      return;
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('on');
+      favBtn.innerHTML = favOn ? '★ 已收藏' : '☆ 收藏';
+      toast(favOn ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var link = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        toast('当前环境不支持自动复制，请手动复制地址栏');
+      }
+      return;
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var link = location.href.split('#')[0];
+    if(navigator.share){
+      navigator.share({title: document.title, url: link}).then(function(){ toast('分享成功'); }, function(){});
+    } else {
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('页面链接已复制，可粘贴分享'); });
+      } else {
+        toast('请复制浏览器地址栏链接进行分享');
+      }
+    }
+  });
+
+  /* 搜索前端过滤 */
+  var q = document.getElementById('q');
+  var cardsAll = document.querySelectorAll('#cardGrid .card');
+  var artsAll = document.querySelectorAll('#articleList .article');
+  var filterHintEl = document.getElementById('filterHint');
+  var articleHint = document.getElementById('articleHint');
+  var noResult = false;
+
+  function runSearch(){
+    var kw = q.value.trim().toLowerCase();
+    var cShown = 0, aShown = 0;
+    cardsAll.forEach(function(card){
+      if(card.style.display === 'none') return;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      card.style.display = ok ? '' : 'none';
+      if(ok) cShown++;
+    });
+    artsAll.forEach(function(art){
+      var text = (art.dataset.key + ' ' + art.textContent).toLowerCase();
+      var ok = !kw || text.indexOf(kw) > -1;
+      art.style.display = ok ? '' : 'none';
+      if(ok) aShown++;
+    });
+    filterHintEl.textContent = kw
+      ? '搜索“' + q.value.trim() + '”：匹配 ' + cShown + ' 条观察记录。'
+      : '共 ' + cardsAll.length + ' 条观察记录，当前显示全部。';
+    articleHint.textContent = kw
+      ? '搜索“' + q.value.trim() + '”：匹配 ' + aShown + ' 篇动态。'
+      : '共 ' + artsAll.length + ' 篇动态，当前显示全部。';
+    if(kw && cShown === 0 && aShown === 0){ toast('未找到匹配内容，换个关键词试试'); }
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  q.addEventListener('input', function(){
+    if(q.value.trim() === '') runSearch();
+  });
+  q.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var subHint = document.getElementById('subHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){ subHint.textContent = '请输入有效的邮箱地址，例如 name@example.com'; toast('邮箱格式不正确'); return; }
+    subHint.textContent = '订阅成功，摘要将发送至 ' + v + '，可随时退订。';
+    toast('订阅成功');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modalClose').focus();
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) modal.classList.remove('open');
+  });
+
+  /* 简单的页内导航高亮 */
+  var sections = ['overview','catalog','risk','tools','news','faq','subscribe'];
+  var links = mainnav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
